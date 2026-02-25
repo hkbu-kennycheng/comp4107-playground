@@ -1,4 +1,4 @@
-package hk.edu.hkbu.comp.comp4107.playground.seromy
+package vincenthui
 
 class SelfIntroduction {
     fun selfIntroduction() {
