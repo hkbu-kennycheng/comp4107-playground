@@ -20,4 +20,6 @@ fun main() {
 
     SelfIntroduction().selfIntroduction()
     println("testing testing")
+    println("testing testing")
+    println("testing testing")
 }
