@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
+<<<<<<< HEAD
+        <option name="gradleJvm" value="17" />
+=======
         <option name="gradleHome" value="" />
+>>>>>>> df9fb4bd938613d4bcd8c6f28ab49408692d63ec
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
