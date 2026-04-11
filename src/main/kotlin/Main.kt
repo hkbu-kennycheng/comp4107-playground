@@ -20,8 +20,7 @@ fun main() {
 
 
 
-    SelfIntroduction().selfIntroduction()
-
+    println("Hello, " + name + "!")
 
     println("Exercise 1b Option A  testing!")
 
