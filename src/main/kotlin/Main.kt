@@ -11,4 +11,5 @@ fun main() {
     // to see how IntelliJ IDEA suggests fixing it.
     SelfIntroduction().selfIntroduction()
     println("EX1B")
+    println("Quick EX1B")
 }
